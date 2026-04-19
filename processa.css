@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 0;
+}
+
+body {
+    background: url(https://image.myanimelist.net/ui/5LYzTBVoS196gvYvw3zjwIPO7Ob60t_7sKSssMEvMcQ);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caixa {
+    width: 320px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(7px);
+    color: white;
+    padding: 20px;
+    border: 2px dashed white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.5s ease-in-out;
+    color: black;
+}
+
+.caixa h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    border-bottom: 2px dashed white;
+    padding-bottom: 10px;
+}
+
+.linha {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+}
+
+.total {
+    border-top: 2px dashed white;
+    margin-top: 15px;
+    padding-top: 10px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+.erro {
+    color: red;
+    text-align: center;
+    font-weight: bold;
+}
+
+.caixa:hover{
+    transform: translateY(-10px) scale(1.1);
+}
